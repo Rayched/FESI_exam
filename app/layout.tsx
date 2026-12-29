@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html>
-      <body>
+      <body className="w-[100dvw] h-[100dvh] flex-col items-center justify-center">
         {children}
       </body>
     </html>
