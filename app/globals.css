@@ -10,9 +10,11 @@
     /* brand/page.tsx 사용 */
 
     --color-maincolor-signin: #0052cc; 
-    /*주 컬러 1: */
+    /*주 컬러 1: 웹페이지 제목, 회원가입 버튼 색상*/
     --color-maincolor-titletext: #6554c0;
-    /*주 컬러 2: */
+    /*주 컬러 2: 중앙 컴포넌트 제목 색상*/
     --color-subcolor-cardborder: #36b37e;
+    /*보조 컬러: 카드 상단 head 부분 컬러*/
     --color-highlight-color: #ff5630;
+    /*강조 컬러: '무료로 시작하기' 버튼 색상*/
 }
