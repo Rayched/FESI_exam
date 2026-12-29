@@ -11,8 +11,9 @@ const InputForm = ({titleText, defaultValue, inputType}: InputFormProps) => {
             <input 
                 type={inputType ? inputType : "text"}
                 placeholder={defaultValue ? defaultValue : ""}
+                autoComplete="off"
                 required
-                className="w-full h-6/12 px-2 bg-gray-50 border-gray-200 border-2 rounded-md focus:outline-blue-500"
+                className="w-full h-6/12 px-2 bg-gray-50 border-gray-200 border-3 rounded-md focus:outline-blue-500"
             />
         </div>
     );
@@ -21,7 +22,7 @@ const InputForm = ({titleText, defaultValue, inputType}: InputFormProps) => {
 export default function LoginPage(){
     return (
         <div className="w-full h-full flex items-center justify-center">
-            <form className="w-3/5 h-3/5 flex flex-col items-center justify-center rounded-md">
+            <form className="w-3/5 h-3/5 flex flex-col items-center justify-center">
                 <InputForm 
                     titleText="이메일"
                     defaultValue="abcd@example.com"
@@ -35,9 +36,14 @@ export default function LoginPage(){
                         type="checkbox"
                         className="w-[20px] h-[20px] mx-2"
                     />
-                    <label className="font-bold text-md">로그인 상태 유지</label>
+                    <label className="font-bold text-[0.9rem]">
+                        로그인 상태 유지
+                    </label>
                 </div>
-                <button type="submit" className="w-3/5 h-1/12 bg-blue-600 text-white font-bold rounded-md cursor-pointer hover:bg-blue-500">
+                <button 
+                    type="submit" 
+                    disabled
+                    className="w-3/5 h-1/12 bg-blue-600 text-white font-bold rounded-md cursor-pointer hover:bg-blue-500 disabled:opacity-50 disabled:cursor-not-allowed">
                     로그인
                 </button>
             </form>

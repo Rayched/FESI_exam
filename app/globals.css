@@ -1,2 +1,7 @@
-@import "tailwindcss"
+@import "tailwindcss";
 
+@theme {
+    --color-primary: #38ada9;
+    --color-teal: #00897B;
+    --color-brand: #0052cc;
+}

@@ -17,6 +17,12 @@ export default function Home() {
         <li className="p-2 bg-white-200 hover:bg-gray-100 hover:font-bold">
           <Link href={"/login"}>로그인 form</Link>
         </li>
+        <li className="p-2 bg-white-200 hover:bg-gray-100 hover:font-bold">
+          <Link href={"/design_token/fix-card"}>Fix Card</Link>
+        </li>
+        <li className="p-2 bg-white-200 hover:bg-gray-100 hover:font-bold">
+          <Link href={"/design_token/plan"}>Plan</Link>
+        </li>
       </ul>
     </div>
   );
