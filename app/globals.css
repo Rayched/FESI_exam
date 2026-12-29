@@ -2,6 +2,17 @@
 
 @theme {
     --color-primary: #38ada9;
+
+    /*design_token/fix-card 사용*/
     --color-teal: #00897B;
     --color-brand: #0052cc;
+
+    /* brand/page.tsx 사용 */
+
+    --color-maincolor-signin: #0052cc; 
+    /*주 컬러 1: */
+    --color-maincolor-titletext: #6554c0;
+    /*주 컬러 2: */
+    --color-subcolor-cardborder: #36b37e;
+    --color-highlight-color: #ff5630;
 }

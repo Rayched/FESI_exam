@@ -23,6 +23,9 @@ export default function Home() {
         <li className="p-2 bg-white-200 hover:bg-gray-100 hover:font-bold">
           <Link href={"/design_token/plan"}>Plan</Link>
         </li>
+        <li className="p-2 bg-white-200 hover:bg-gray-100 hover:font-bold">
+          <Link href={"/brand"}>Brand</Link>
+        </li>
       </ul>
     </div>
   );
