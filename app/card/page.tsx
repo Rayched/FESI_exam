@@ -18,7 +18,7 @@ const Card = () => {
                         새로 나온 도구를 어떻게 고르고 익힐까요? <br/>
                         직접 써 본 개발자들의 이야기를 모았습니다.
                     </p>
-                    <button type="button" className="bg-blue-600 text-white p-2 rounded-md mx-2 font-medium hover:bg-blue-500">
+                    <button type="button" className="bg-blue-600 text-white p-2 rounded-md mx-2 font-medium hover:bg-blue-500 cursor-pointer">
                         더 보기
                     </button>
                 </div>
