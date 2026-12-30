@@ -1,33 +1,25 @@
-/**또 다른 solution */
-const badgeColors = {
-    alert: "bg-rose-500",
-    progress: "bg-lime-500"
-}
+import { Badge } from "./badge";
 
-interface BadgeProps {
-    colorname: keyof typeof badgeColors;
-    children: React.ReactNode;
-};
-
-const Badge = ({colorname, children}: BadgeProps) => {
-    //colorname-color_app_value를 붙여서 하는 것은 안됐음
-    //그래서 개별로 분리해서 전달하는 식으로 우회
-    /**
-     * <div className={`bg-${colorname}-${color_app_value}`}>
-     */
-    return (
-        <div className={`flex px-3 py-2 mx-1 ${badgeColors[colorname]} font-medium`}>
-            {children}
-        </div>
-    );
-
-};
-
-export default function BadgePage(){
-    return (
-        <div className="flex gap-4 p-4">
-            <Badge colorname="alert">마감</Badge>
-            <Badge colorname="progress">모집 중</Badge>
-        </div>
-    );
+export default function BadgePage() {
+  return (
+    <main className="flex h-screen items-center justify-center">
+      <ul className="w-96 divide-y divide-border">
+        <li className="flex items-center justify-between py-3">
+          React 스터디 <Badge>모집 중</Badge>
+        </li>
+        <li className="flex items-center justify-between py-3">
+          CSS 스터디 <Badge variant="destructive">마감 임박</Badge>
+        </li>
+        <li className="flex items-center justify-between py-3">
+          테스트 스터디 <Badge variant="secondary">모집 예정</Badge>
+        </li>
+        <li className="flex items-center justify-between py-3">
+          배포 스터디 <Badge variant="outline">마감</Badge>
+        </li>
+        <li className="flex items-center justify-between py-3">
+          디자인 스터디 <Badge className="bg-brand">추천</Badge>
+        </li>
+      </ul>
+    </main>
+  );
 }
