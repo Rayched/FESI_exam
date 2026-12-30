@@ -1,3 +1,18 @@
+import { constants } from "buffer";
+
+const ButtonVariants = {
+  primary: "bg-primary_bgcolor text-primary_color hover:opacity-80",
+  secondary: "bg-secondary_bgcolor text-primary_bgcolor hover:opacity-50",
+  destructive: "bg-destructive_bgcolor text-primary_color hover:opacity-80",
+  outline: "border border-btn_border px-4 py-2 text-gray-900 hover:bg-btn_hover_bgcolor",
+  ghost: "hover:bg-btn_hover_bgcolor"
+};
+
+interface ButtonProps {
+  variant: keyof typeof ButtonVariants;
+  children: React.ReactNode;
+};
+
 /*
   버튼 토큰: S03에서 만든 버튼 세 개의 색을 토큰으로 바꾸고, 두 개를 더하기
   | 이름        | 배경    | 글자    |
@@ -9,33 +24,24 @@
   - muted: #f1f5f9 (Outline과 Ghost에 마우스를 올렸을 때 배경)
   - Default, Secondary, Destructive는 마우스를 올리면 조금 투명해짐
 */
+
+const Button = ({variant, children}: ButtonProps) => {
+  return (
+    <button 
+      className={`rounded-md px-4 py-2 ${ButtonVariants[variant]}`}>
+        {children}
+    </button>
+  );
+};
+
 export default function ButtonPage() {
   return (
     <main className="flex h-screen items-center justify-center gap-3">
-      <button
-        type="button"
-        className="rounded-md bg-primary_bgcolor px-4 py-2 text-primary_color hover:opacity-80"
-      >
-        Default
-      </button>
-      <button
-        type="button"
-        className="rounded-md bg-secondary_bgcolor px-4 py-2 text-primary_bgcolor hover:opacity-50"
-      >
-        Secondary
-      </button>
-      <button type="button" className="rounded-md px-4 py-2 bg-destructive_bgcolor text-primary_color hover:opacity-80">
-        Destructive
-      </button>
-      <button
-        type="button"
-        className="rounded-md border border-btn_border px-4 py-2 text-gray-900 hover:bg-btn_hover_bgcolor"
-      >
-        Outline
-      </button>
-      <button type="button" className="rounded-md px-4 py-2 hover:bg-btn_hover_bgcolor">
-        Ghost
-      </button>
+      <Button variant="primary">Default</Button>
+      <Button variant="secondary">Secondary</Button>
+      <Button variant="destructive">Destructive</Button>
+      <Button variant="outline">Outline</Button>
+      <Button variant="ghost">Ghost</Button>
     </main>
   );
 }
