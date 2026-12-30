@@ -14,7 +14,8 @@ const ExamPathDatas: PathDataType[] = [
   {pathname: "Fix Card", pathvalue: "/design_token/fix-card", build_date: "20261229"},
   {pathname: "Plan", pathvalue: "/design_token/plan", build_date: "20261229"},
   {pathname: "Brand", pathvalue: "/brand", build_date: "20261229"},
-  {pathname: "버튼", pathvalue: "/button", build_date: "20261230"}
+  {pathname: "버튼", pathvalue: "/button", build_date: "20261230"},
+  {pathname: "Tailwind S07 Recap", pathvalue: "/tailwind_s07", build_date: "20261230"}
 ];
 
 export default function Home() {

@@ -1,11 +1,11 @@
+import Button from "@/app/_lib/_components/Button";
+import { cn } from "@/app/_lib/cn";
 import { clsx } from "clsx";
-import { Button } from "@/components/button";
-import { cn } from "@/lib/cn";
 
 type Props = React.ComponentProps<"button">;
 
 export function SaveButton({ children }: Props) {
-  return <Button>{children}</Button>;
+  return <Button variant="primary">{children}</Button>;
 }
 
 export function SendButton({ className, ...props }: Props) {
