@@ -10,7 +10,7 @@ import { extendTailwindMerge, twMerge } from "tailwind-merge";
 const customTwMerge = extendTailwindMerge({
     extend: {
         theme: {
-            color: ["btn_bgcolor"]
+            color: ["default"]
         }
     }
 });
