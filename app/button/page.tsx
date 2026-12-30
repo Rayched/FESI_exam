@@ -1,5 +1,6 @@
 import { constants } from "buffer";
 import clsx from "clsx";
+import { cn } from "../_lib/cn";
 
 const ButtonVariants = {
   primary: "bg-primary_bgcolor text-primary_color hover:opacity-80",
@@ -33,14 +34,15 @@ interface ButtonProps extends React.ComponentProps<"button">{
   - Default, Secondary, Destructive는 마우스를 올리면 조금 투명해짐
 */
 
-const Button = ({variant, disabled, size_variants, children}: ButtonProps) => {
+const Button = ({variant, disabled, size_variants, className, children}: ButtonProps) => {
   return (
     <button 
-      className={clsx(
+      className={cn(
         "rounded-md",
         ButtonVariants[variant],
         size_variants && SizeVariants[size_variants],
-        disabled && "opacity-80"
+        disabled && "opacity-80",
+        className
         )
       }>
         {children}
@@ -51,7 +53,7 @@ const Button = ({variant, disabled, size_variants, children}: ButtonProps) => {
 export default function ButtonPage() {
   return (
     <main className="flex h-screen items-center justify-center gap-3">
-      <Button variant="primary" size_variants="md">Default</Button>
+      <Button variant="primary" size_variants="md" className="bg-highlight-color">Default</Button>
       <Button variant="secondary" size_variants="md">Secondary</Button>
       <Button variant="destructive" size_variants="lg">Destructive</Button>
       <Button variant="outline" size_variants="md">Outline</Button>
