@@ -7,20 +7,20 @@ import Button from "@/app/_lib/_components/Button";
 */
 export default function ProductPage() {
   return (
-    <main className="mx-auto max-w-4xl p-6 flex flex-col items-center md:flex-row md:justify-between">
+    <main className="mx-auto max-w-4xl p-6 flex flex-col items-center md:flex-row md:gap-8">
       <img
         src="/products/lamp.svg"
         alt="보라색 갓을 씌운 침실 조명"
-        className="w-full max-w-xl max-h-xl rounded-xl md:max-w-md md:max-h-md"
+        className="w-full max-w-md max-h-md rounded-xl md:max-w-sm md:max-h-sm"
       />
-      <div className="md:mx-3">
-        <h1 className="mt-6 text-2xl font-bold">침실 조명</h1>
-        <p className="mt-2 text-sm text-gray-600">
+      <div className="md:flex flex-col justify-between">
+        <h1 className="mt-6 text-2xl font-bold md:text-4xl">침실 조명</h1>
+        <p className="mt-2 text-sm text-gray-600 md:text-xl">
           잠들기 전에 켜 두기 좋은 은은한 조명입니다. 밝기를 세 단계로 조절할 수
           있습니다.
         </p>
         <p className="mt-4 text-xl font-bold">48,000원</p>
-        <Button variant="primary" size_variants="md" className="mt-6 w-full md:max-w-2/5">장바구니에 담기</Button>
+        <Button variant="primary" size_variants="md" className="mt-6 w-full">장바구니에 담기</Button>
       </div>
     </main>
   );
