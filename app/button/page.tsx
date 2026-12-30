@@ -1,4 +1,5 @@
 import { constants } from "buffer";
+import clsx from "clsx";
 
 const ButtonVariants = {
   primary: "bg-primary_bgcolor text-primary_color hover:opacity-80",
@@ -8,8 +9,15 @@ const ButtonVariants = {
   ghost: "hover:bg-btn_hover_bgcolor"
 };
 
-interface ButtonProps {
+const SizeVariants = {
+  sm: "px-2 py-1 text-sm",
+  md: "px-4 py-2 text-base",
+  lg: "px-6 py-3 text-lg"
+};
+
+interface ButtonProps extends React.ComponentProps<"button">{
   variant: keyof typeof ButtonVariants;
+  size_variants?: keyof typeof SizeVariants;
   children: React.ReactNode;
 };
 
@@ -25,10 +33,16 @@ interface ButtonProps {
   - Default, Secondary, Destructive는 마우스를 올리면 조금 투명해짐
 */
 
-const Button = ({variant, children}: ButtonProps) => {
+const Button = ({variant, disabled, size_variants, children}: ButtonProps) => {
   return (
     <button 
-      className={`rounded-md px-4 py-2 ${ButtonVariants[variant]}`}>
+      className={clsx(
+        "rounded-md",
+        ButtonVariants[variant],
+        size_variants && SizeVariants[size_variants],
+        disabled && "opacity-80"
+        )
+      }>
         {children}
     </button>
   );
@@ -37,11 +51,11 @@ const Button = ({variant, children}: ButtonProps) => {
 export default function ButtonPage() {
   return (
     <main className="flex h-screen items-center justify-center gap-3">
-      <Button variant="primary">Default</Button>
-      <Button variant="secondary">Secondary</Button>
-      <Button variant="destructive">Destructive</Button>
-      <Button variant="outline">Outline</Button>
-      <Button variant="ghost">Ghost</Button>
+      <Button variant="primary" size_variants="md">Default</Button>
+      <Button variant="secondary" size_variants="md">Secondary</Button>
+      <Button variant="destructive" size_variants="lg">Destructive</Button>
+      <Button variant="outline" size_variants="md">Outline</Button>
+      <Button variant="ghost" size_variants="sm">Ghost</Button>
     </main>
   );
 }
