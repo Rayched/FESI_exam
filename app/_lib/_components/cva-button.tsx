@@ -23,9 +23,7 @@ const buttonVariants = cva("rounded-md", {
 
 type ButtonProps = React.ComponentProps<"button"> & VariantProps<typeof buttonVariants>;
 
-export const CVA_Button = ({
-    variant = "primary", size = "md", disabled, className, children
-}: ButtonProps) => {
+export const CVA_Button = ({variant = "primary", size = "md", disabled, className, children}: ButtonProps) => {
     return (
         <button
             className={
