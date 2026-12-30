@@ -14,26 +14,26 @@ export default function ButtonPage() {
     <main className="flex h-screen items-center justify-center gap-3">
       <button
         type="button"
-        className="rounded-md bg-blue-700 px-4 py-2 text-white"
+        className="rounded-md bg-primary_bgcolor px-4 py-2 text-primary_color hover:opacity-80"
       >
         Default
       </button>
       <button
         type="button"
-        className="rounded-md bg-gray-100 px-4 py-2 text-gray-900"
+        className="rounded-md bg-secondary_bgcolor px-4 py-2 text-primary_bgcolor hover:opacity-50"
       >
         Secondary
       </button>
-      <button type="button" className="rounded-md px-4 py-2">
+      <button type="button" className="rounded-md px-4 py-2 bg-destructive_bgcolor text-primary_color hover:opacity-80">
         Destructive
       </button>
       <button
         type="button"
-        className="rounded-md border border-gray-300 px-4 py-2 text-gray-900"
+        className="rounded-md border border-btn_border px-4 py-2 text-gray-900 hover:bg-btn_hover_bgcolor"
       >
         Outline
       </button>
-      <button type="button" className="rounded-md px-4 py-2">
+      <button type="button" className="rounded-md px-4 py-2 hover:bg-btn_hover_bgcolor">
         Ghost
       </button>
     </main>
