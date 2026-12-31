@@ -1,14 +1,22 @@
 import { cn } from "@/app/_lib/cn";
-import { cva } from "class-variance-authority";
 
-function ProductHeaderButton({children, className, ...props}: React.ComponentProps<"button">){
+const ButtonVariants = {
+    LoginBtn: "border border-border hover:bg-muted",
+    SignupBtn: "bg-primary text-white hover:opacity-90"
+}
+
+interface I_ProductHeaderButton {
+    btnId: keyof typeof ButtonVariants
+    children: React.ReactNode;
+};
+
+function ProductHeaderButton({btnId, children}: I_ProductHeaderButton){
     return (
         <button
             className={cn(
                 "rounded-md px-4 py-2",
-                className
+                ButtonVariants[btnId]
             )}
-            {...props}
         >
             {children}
         </button>

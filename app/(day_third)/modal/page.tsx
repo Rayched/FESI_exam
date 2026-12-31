@@ -1,15 +1,15 @@
 "use client";
 
 import { useState } from "react";
-import { Button } from "@/components/atoms/button";
-import { Modal } from "@/components/organisms/modal";
+import { Modal } from "../_components/(productlist)/organisms/modal";
+import Button from "@/app/_lib/_components/Button";
 
 export default function ModalPage() {
   const [open, setOpen] = useState(false);
 
   return (
     <main className="flex h-screen items-center justify-center">
-      <Button onClick={() => setOpen(true)}>이름 바꾸기</Button>
+      <Button variant="primary" onClick={() => setOpen(true)}>이름 바꾸기</Button>
       <Modal
         open={open}
         onClose={() => setOpen(false)}
