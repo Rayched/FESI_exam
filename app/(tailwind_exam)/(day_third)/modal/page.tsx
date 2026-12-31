@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { Modal, ModalCloseBtn, ModalContents, ModalFooter, ModalTitle } from "../_components/(productlist)/organisms/modal";
-import Button from "@/app/_lib/_components/Button";
+import Button from "@/app/(tailwind_exam)/_lib/_components/Button";
 import ModalButton from "../_components/(modal)/Button";
 
 export default function ModalPage() {

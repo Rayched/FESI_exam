@@ -1,6 +1,6 @@
 // S02 코드 3의 배지에 종류를 더하고, 색을 S05의 토큰으로 바꿔 둠
 
-import { cn } from "@/app/_lib/cn";
+import { cn } from "@/app/(tailwind_exam)/_lib/cn";
 import { cva } from "class-variance-authority";
 
 const Variants = cva(

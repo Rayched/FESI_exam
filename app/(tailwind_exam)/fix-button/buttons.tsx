@@ -1,5 +1,5 @@
-import Button from "@/app/_lib/_components/Button";
-import { cn } from "@/app/_lib/cn";
+import Button from "@/app/(tailwind_exam)/_lib/_components/Button";
+import { cn } from "@/app/(tailwind_exam)/_lib/cn";
 import { clsx } from "clsx";
 
 type Props = React.ComponentProps<"button">;

@@ -1,4 +1,4 @@
-import { cn } from "@/app/_lib/cn"
+import { cn } from "@/app/(tailwind_exam)/_lib/cn"
 import { cva, VariantProps } from "class-variance-authority";
 
 

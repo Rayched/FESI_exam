@@ -1,6 +1,6 @@
 "use client";
 
-import { ModalContext } from "@/app/_context/ModalContext";
+import { ModalContext } from "@/app/(tailwind_exam)/_context/ModalContext";
 import ModalButton from "../../(modal)/Button";
 import { useContext, useLayoutEffect, useRef } from "react";
 

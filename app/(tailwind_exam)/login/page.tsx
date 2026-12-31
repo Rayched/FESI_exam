@@ -1,5 +1,5 @@
 
-import Button from "@/app/_lib/_components/Button";
+import Button from "@/app/(tailwind_exam)/_lib/_components/Button";
 import { Input } from "../_lib/_components/input";
 
 const Styles = {

@@ -1,4 +1,4 @@
-import Button from "@/app/_lib/_components/Button";
+import Button from "@/app/(tailwind_exam)/_lib/_components/Button";
 
 /*
   상품 상세

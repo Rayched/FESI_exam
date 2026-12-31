@@ -1,4 +1,4 @@
-import { cn } from "@/app/_lib/cn";
+import { cn } from "@/app/(tailwind_exam)/_lib/cn";
 
 const buttonVariants = {
   primary: "bg-primary_bgcolor text-primary_color hover:opacity-80",
