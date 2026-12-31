@@ -2,7 +2,8 @@ import { cn } from "@/app/_lib/cn";
 
 const ButtonVariants = {
     LoginBtn: "border border-border hover:bg-muted",
-    SignupBtn: "bg-primary text-white hover:opacity-90"
+    SignupBtn: "bg-primary text-white hover:opacity-90",
+    SearchBtn: "bg-primary_bgcolor text-secondary_bgcolor shrink-0 opacity-90"
 }
 
 interface I_ProductHeaderButton {

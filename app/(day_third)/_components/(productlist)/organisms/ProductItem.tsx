@@ -2,12 +2,11 @@ import { Product } from "../../../_data/products";
 
 interface I_ProductItem {
     product_data: Product;
-
 };
 
 function ProductItem({product_data}: I_ProductItem){
     return (
-        <li className="overflow-hidden rounded-xl border border-border">
+        <li className="overflow-hidden rounded-xl bg-secondary_bgcolor shadow-md">
             <img 
                 src={product_data.image}
                 alt={product_data.name}
