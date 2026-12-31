@@ -15,7 +15,8 @@ const ExamPathDatas: PathDataType[] = [
   {pathname: "Plan", pathvalue: "/design_token/plan", build_date: "20261229"},
   {pathname: "Brand", pathvalue: "/brand", build_date: "20261229"},
   {pathname: "버튼", pathvalue: "/button", build_date: "20261230"},
-  {pathname: "반응형 디자인", pathvalue: "/responsive_design", build_date: "20261230"}
+  {pathname: "반응형 디자인", pathvalue: "/responsive_design", build_date: "20261230"},
+  {pathname: "3일차 작업", pathvalue: "/day_third", build_date: "20261231"}
 ];
 
 export default function Home() {
@@ -41,6 +42,20 @@ export default function Home() {
         {
           ExamPathDatas.map((data) => {
             if(data.build_date !== "20261230") return null;
+
+            return (
+              <li key={`${data.build_date}_${data.pathname}`} className="p-2 bg-white-200 hover:bg-gray-100 hover:font-bold">
+                <Link href={data.pathvalue}>{data.pathname}</Link>
+              </li>
+            );
+          })
+        }
+      </ul>
+      <ul className="flex-col my-2 px-2">
+        <h4 className="font-bold">{"3일차 / 2026.12.31"}</h4>
+        {
+          ExamPathDatas.map((data) => {
+            if(data.build_date !== "20261231") return null;
 
             return (
               <li key={`${data.build_date}_${data.pathname}`} className="p-2 bg-white-200 hover:bg-gray-100 hover:font-bold">

@@ -8,41 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "14afda0ed34da2de",
+            "id": "9249db495078f220",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20261229_report.md",
+                "file": "20261231_report.md",
                 "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "20261229_report"
-            }
-          },
-          {
-            "id": "ef613844e9915eeb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "20261230_report.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "20261230_report"
+              "title": "20261231_report"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -210,9 +189,13 @@
       "bases:새 베이스 생성하기": false
     }
   },
-  "active": "ef613844e9915eeb",
+  "active": "9249db495078f220",
   "lastOpenFiles": [
-    "20261229_report.md",
-    "20261230_report.md"
+    "imgs/atomic_design.png",
+    "imgs",
+    "새 폴더",
+    "20261231_report.md",
+    "20261230_report.md",
+    "20261229_report.md"
   ]
 }
