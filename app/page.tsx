@@ -16,7 +16,7 @@ const ExamPathDatas: PathDataType[] = [
   {pathname: "Brand", pathvalue: "/brand", build_date: "20261229"},
   {pathname: "버튼", pathvalue: "/button", build_date: "20261230"},
   {pathname: "반응형 디자인", pathvalue: "/responsive_design", build_date: "20261230"},
-  {pathname: "3일차 작업", pathvalue: "/day_third", build_date: "20261231"}
+  {pathname: "상품 목록", pathvalue: "/productlist", build_date: "20261231"}
 ];
 
 export default function Home() {

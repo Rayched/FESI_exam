@@ -1,6 +1,6 @@
-import ProductItem from "../../_components/organisms/ProductItem";
-import ProductTemplate from "../../_components/template/Template";
-import { products } from "../../_data/products";
+import ProductItem from "../_components/(productlist)/organisms/ProductItem";
+import ProductTemplate from "../_components/(productlist)/template/Template";
+import { products } from "../_data/products";
 
 export default function HomePage() {
   return (
