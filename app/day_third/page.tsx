@@ -1,6 +1,6 @@
 import Link from "next/link";
 import HeaderPage from "./header/page";
-import HomePage from "./home/page";
+import HomePage from "./(product)/home/page";
 
 type PathDataType = {
   pathname: string, //바로가기 이름
