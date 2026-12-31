@@ -1,0 +1,23 @@
+.ball {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: var(--color-primary);
+    animation: jump 1.5s ease-in-out infinite;
+}
+
+.ball:hover {
+    animation-play-state: paused;
+}
+
+@keyframes jump {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-100px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
