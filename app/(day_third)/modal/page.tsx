@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Modal, ModalFooter, ModalTitle } from "../_components/(productlist)/organisms/modal";
+import { Modal, ModalCloseBtn, ModalFooter, ModalTitle } from "../_components/(productlist)/organisms/modal";
 import Button from "@/app/_lib/_components/Button";
 import ModalButton from "../_components/(modal)/Button";
 
@@ -23,7 +23,7 @@ export default function ModalPage() {
           </label>
         <ModalFooter>
           <ModalButton variant="primary" onClick={() => setOpen(false)}>저장</ModalButton>
-          <ModalButton variant="outline" onClick={() => setOpen(false)}>취소</ModalButton>
+          <ModalCloseBtn />
         </ModalFooter>
       </Modal>
     </main>

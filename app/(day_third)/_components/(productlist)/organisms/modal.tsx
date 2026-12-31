@@ -1,7 +1,8 @@
 "use client";
 
-import Button from "@/app/_lib/_components/Button";
+import { ModalContext } from "@/app/_context/ModalContext";
 import ModalButton from "../../(modal)/Button";
+import { useContext } from "react";
 
 export const ModalTitle = ({children}: {children: React.ReactNode}) => {
   return (
@@ -21,13 +22,27 @@ type ModalProps = {
   children: React.ReactNode;
 };
 
+export function ModalCloseBtn(){
+  const onClose = useContext(ModalContext);
+
+  if(!onClose) throw new Error("This Button can use in <Modal />");
+  
+  return (
+    <ModalButton variant="outline" onClick={onClose}>
+      취소
+    </ModalButton>
+  );
+}
+
 export function Modal({open,children, onClose}: ModalProps) {
   if (!open) return null;
   return (
-    <div className="fixed inset-0 flex items-center justify-center bg-black/50">
-      <div className="w-96 rounded-xl bg-white p-6">
-        {children}
+    <ModalContext value={onClose}>
+      <div className="fixed inset-0 flex items-center justify-center bg-black/50">
+        <div className="w-96 rounded-xl bg-white p-6">
+          {children}
+        </div>
       </div>
-    </div>
+    </ModalContext>
   );
 }
