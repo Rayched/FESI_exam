@@ -4,21 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "8496b5893151266b",
+        "id": "68de21999755d025",
         "type": "tabs",
         "children": [
           {
-            "id": "9249db495078f220",
+            "id": "baa597e9a6b60379",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "20261231_report.md",
-                "mode": "source",
-                "source": false
+                "file": "ref/Tailwind_CSS/s06.pdf"
               },
-              "icon": "lucide-file",
-              "title": "20261231_report"
+              "icon": "lucide-file-text",
+              "title": "s06"
             }
           }
         ]
@@ -189,13 +187,21 @@
       "bases:새 베이스 생성하기": false
     }
   },
-  "active": "9249db495078f220",
+  "active": "baa597e9a6b60379",
   "lastOpenFiles": [
-    "imgs/atomic_design.png",
-    "imgs",
-    "새 폴더",
     "20261231_report.md",
-    "20261230_report.md",
-    "20261229_report.md"
+    "ref/Tailwind_CSS/s06.pdf",
+    "ref/Tailwind_CSS/s08.pdf",
+    "ref/Tailwind_CSS/s09.pdf",
+    "ref/Tailwind_CSS/s11.pdf",
+    "ref/Tailwind_CSS/s10.pdf",
+    "20261229_report.md",
+    "ref/CSS_Animation/s02.pdf",
+    "ref/CSS_Animation/s01.pdf",
+    "ref/CSS_Animation/s03.pdf",
+    "ref/Tailwind_CSS/s04.pdf",
+    "ref/Tailwind_CSS/s01.pdf",
+    "imgs/atomic_design.png",
+    "20261230_report.md"
   ]
 }
