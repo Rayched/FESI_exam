@@ -7,7 +7,7 @@ import "./card.css";
 export default function CardPage() {
   return (
     <main className="p-8">
-      <article className="w-[320px] overflow-hidden border border-[#e5e7eb] rounded-[12px] bg-white shadow-md">
+      <article className="w-[320px] overflow-hidden border border-[#e5e7eb] rounded-xl bg-white shadow-md">
         <div className="p-6">
           <h2 className="text-xl font-bold">김코딩</h2>
           <p className="mt-1 text-[#6b7280]">프론트엔드 개발자</p>
